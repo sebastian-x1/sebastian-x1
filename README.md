@@ -44,7 +44,7 @@ Simulated cross-site request forgery (CSRF) attacks in a VirtualBox environment 
 ## 📫 Let's Connect
 
 - 📧 seb.xylo@gmail.com
-- 💼 [LinkedIn](https://linkedin.com/in/sebastianxayaphet)
+- 💼 [LinkedIn](www.linkedin.com/in/sebastian-xayaphet-9289a0230)
 
 ---
 
