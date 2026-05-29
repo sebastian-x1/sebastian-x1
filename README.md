@@ -1,35 +1,17 @@
-# Hi, I'm Sebastian Xayaphet 👋
+## Sebastian Xayaphet | Cybersecurity | IAM & Fintech Compliance
 
-I'm an entry-level cybersecurity analyst based in Beaumont, TX with a B.S. in Cybersecurity from Lamar University. I'm passionate about protecting systems, understanding attacker behavior, and applying security principles to real-world environments — particularly in fintech and financial services.
+B.S. Cybersecurity – Lamar University
+Currently: Associate Banker @ JPMorgan Chase (KYC/BSA Compliance)
+Targeting: IAM | SOC Operations | Fintech Security
 
----
+## What I'm Building
+- Active Directory home lab (user provisioning, GPO, OU structure)
+- Network traffic analysis projects (Wireshark, Nmap)
+- Security+ (SY0-701) — in progress
 
-## 🔐 What I Work On
-
-- **Network Security** — Traffic analysis, vulnerability scanning, and threat detection using Wireshark and Nmap
-- **Web Application Security** — Hands-on lab work with CSRF attack simulation, session management analysis, and secure design validation
-- **Risk & Compliance** — Documenting security findings, mitigation recommendations, and aligning controls to best practices
-
----
-
-## 🛠️ Skills & Tools
-
-**Security**
-`Wireshark` `Nmap` `Kali Linux` `Vulnerability Assessment` `Log Analysis` `Incident Documentation`
-
-**Networking & Systems**
-`TCP/IP` `DNS` `HTTP/S` `Linux` `Windows` `Active Directory` `Virtual Machines`
-
-**Development & Productivity**
-`Python` `Apache2` `Microsoft Excel` `Microsoft Word`
-
----
-
-## 🏦 Fintech & Financial Security Interest
-
-I'm actively pursuing opportunities at the intersection of **cybersecurity and financial technology**. My background in regulated operational environments — including cash handling, audit documentation, and compliance enforcement — gives me a practical foundation for fraud analysis, GRC, and financial security roles.
-
----
+## Core Skills
+Identity Lifecycle Management · Active Directory · Wireshark · Nmap · 
+Python · Linux · KYC/BSA Compliance · Least-Privilege Access Control
 
 ## 📂 Projects
 
@@ -42,7 +24,7 @@ Simulated cross-site request forgery (CSRF) attacks in a VirtualBox environment 
 ---
 
 ## 📫 Let's Connect
-
+- 📍 Houston/Austin/Dallas | Open to work
 - 📧 seb.xylo@gmail.com
 - 💼 [LinkedIn](www.linkedin.com/in/sebastian-xayaphet-9289a0230)
 
